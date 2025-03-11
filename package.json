@@ -1,0 +1,10 @@
+{
+  "name": "zerotrust-proxy",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Reverse proxy with mTLS header validation and rate-limit buckets",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test dist/*.test.js"
+  }
+}
