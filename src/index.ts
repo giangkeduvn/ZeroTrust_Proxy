@@ -7,7 +7,7 @@ export interface ServiceConfig {
 export function createConfig(overrides: Partial<ServiceConfig> = {}): ServiceConfig {
   return {
     name: overrides.name ?? 'ZeroTrust_Proxy',
-    maxRetries: overrides.maxRetries ?? 3,
-    revision: overrides.revision ?? 41,
+    maxRetries: overrides.maxRetries ?? 4,
+    revision: overrides.revision ?? 42,
   };
 }
