@@ -1,6 +1,6 @@
 {
   "name": "zerotrust-proxy",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "type": "module",
   "description": "Reverse proxy with mTLS header validation and rate-limit buckets",
   "scripts": {
