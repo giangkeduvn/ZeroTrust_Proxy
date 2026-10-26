@@ -5,7 +5,7 @@ import (
 	"os"
 )
 
-const appVersion = "0.2.2"
+const appVersion = "0.3.3"
 
 func main() {
 	fmt.Printf("%s v%s (pid=%d)\n", "ZeroTrust_Proxy", appVersion, os.Getpid())
